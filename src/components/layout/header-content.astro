@@ -2,9 +2,8 @@
 import { Icon } from "astro-icon/components";
 import { getLocaleUrl } from "@utils/i18n";
 import MainNav from "@components/layout/nav/main-nav.astro";
-import Logo from '@images/logo.svg';
-import LogoWhite from '@images/logo-white.svg';
 import { themeConfig } from '~/theme.config';
+import LogoDark from '@images/logo-dark.svg';
 
 interface Props {
   locale: string;
@@ -41,17 +40,19 @@ const { locale, button, tabIndex = 0, shrink = true, isHome, ctaButton, github, 
         {button.text}
       </a>
     ) : isHome ? (
-      <span aria-hidden="true">
-        <Logo class:list={['header-logo-dark h-10 w-fit touch-none select-none', logoTheme === 'dark' ? 'hidden' : logoTheme === 'light' ? 'block' : 'block dark:hidden']} />
-        <LogoWhite class:list={['touch-none^ header-logo-white h-10 w-fit select-none', logoTheme === 'dark' ? 'hidden' : logoTheme === 'light' ? 'block' : 'hidden dark:block']} />
+      <span aria-hidden="true" class="flex items-center gap-3">
+        <span class="flex h-11 w-11 items-center justify-center rounded-full border border-stone-300 bg-white/90 p-1 shadow-sm dark:border-stone-700 dark:bg-stone-900">
+          <LogoDark class="h-full w-full" />
+        </span>
       </span>
     ) : (
-      <a href={getLocaleUrl('/', locale)} class="block w-fit select-none" tabindex={tabIndex}>
+      <a href={getLocaleUrl('/', locale)} class="flex w-fit select-none items-center gap-3" tabindex={tabIndex}>
         <p class="sr-only hidden" id="siteNameLogo">
           {themeConfig.name}
         </p>
-        <Logo aria-labelledby="siteNameLogo" class:list={['header-logo-dark h-10 w-fit', logoTheme === 'dark' ? 'hidden' : logoTheme === 'light' ? 'block' : 'block dark:hidden']} />
-        <LogoWhite aria-labelledby="siteNameLogo" class:list={['header-logo-white h-10 w-fit', logoTheme === 'light' ? 'hidden' : logoTheme === 'dark' ? 'block' : 'hidden dark:block']} />
+        <span class="flex h-11 w-11 items-center justify-center rounded-full border border-stone-300 bg-white/90 p-1 shadow-sm dark:border-stone-700 dark:bg-stone-900">
+          <LogoDark class="h-full w-full" />
+        </span>
       </a>
     )
   }

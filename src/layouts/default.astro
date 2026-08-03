@@ -49,7 +49,7 @@ interface Props {
   locale?: string;
   noi18n?: boolean;
   isHome?: boolean;
-  noTitleSlug?: boolean; // if true, the title slug (e.g. " | Stardrive") will not be added to the title
+  noTitleSlug?: boolean; // if true, the title slug will not be added to the title
   schemaType?: 'WebPage' | 'FAQPage';
   collection?: CollectionKey; // we need this (for things like events or integration_options) to identify whether pages are translated or not
   contentId?: string; // we need this (for things like events or integration_options) to identify whether pages are translated or not
@@ -102,7 +102,7 @@ const showTopBanner = (themeConfig.promotions?.topBanner && header?.showTopBanne
     <div class="relative w-full">
       {
         header?.hidden !== true && (
-          <Header {locale} button={header?.button ?? undefined} github="https://github.com/peltmonger/stardrive" ctaButton={{ text: t('labels.signup'), href: getLocaleUrl('signup', locale) }} {isHome} fixed={header?.fixed} overlay={header?.overlay} overlayTheme="dark" scrollDownThreshold={header?.scrollDownThreshold} closeIcon={header?.closeIcon} hasTopBanner={showTopBanner} />
+          <Header {locale} button={header?.button ?? undefined} github="https://github.com/hatarslnn" {isHome} fixed={header?.fixed} overlay={header?.overlay} overlayTheme="dark" scrollDownThreshold={header?.scrollDownThreshold} closeIcon={header?.closeIcon} hasTopBanner={showTopBanner} />
         )
       }
       <main role="main" class="relative z-40">

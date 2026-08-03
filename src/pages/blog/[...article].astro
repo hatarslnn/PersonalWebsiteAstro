@@ -3,10 +3,8 @@ import Layout from "@layouts/article.astro";
 import Single from "@components/blog/single.astro";
 import { getCollection, getEntry } from 'astro:content';
 import type { CollectionEntry } from "astro:content";
-import type { ImageMetadata } from 'astro';
 import { themeConfig } from '~/theme.config';
 import { sortArticleList, getAdjacentArticles } from "@utils/blog";
-import FallbackImage from "@images/content/articles-fallback.jpg";
 
 export async function getStaticPaths() {
   const entries = await getCollection('articles', ({ id, data }) => {
@@ -26,7 +24,7 @@ const entry = await getEntry('articles', locale + '/' + Astro.params.article as 
 if (!entry) return Astro.rewrite('/404_dynamic');
 
 // define image
-const imageFile: ImageMetadata | undefined = entry.data.image?.file ? entry.data.image.file : (!entry.data.image?.url && themeConfig.articles?.imageFallback) ? FallbackImage : undefined;
+const imageFile = undefined;
 
 // Get all articles for navigation
 const allArticles = sortArticleList(await getCollection('articles', ({ id, data }) => {
@@ -40,13 +38,9 @@ const currentIndex = allArticles.findIndex(article => article.id === entry.id);
 const { prev, next } = getAdjacentArticles(currentIndex, allArticles) ?? { prev: undefined, next: undefined };
 
 // Get article image url
-const imgUrl = (function() {
-  const url = imageFile?.src ? imageFile.src : entry.data.image?.url ? entry.data.image?.url : null;
-  if (!url) return undefined;
-  return url.split('/').pop()?.split('.')[0];
-})();
----
+const imgUrl = entry.data.image?.url ? entry.data.image.url.split("/").pop()?.split(".")[0] : undefined;
 
-<Layout title={entry.data.title} imgFallback={imageFile == FallbackImage} description={entry.data.excerpt} {imgUrl} {locale}>
+---
+<Layout title={entry.data.title} description={entry.data.excerpt} {imgUrl} {locale}>
   <Single {entry} {locale} {prev} {next} {imageFile} />
 </Layout>

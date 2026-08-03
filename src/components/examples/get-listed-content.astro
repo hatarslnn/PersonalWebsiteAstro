@@ -21,11 +21,11 @@ interface Props {
 const { locale = themeConfig.i18n.defaultLocale } = Astro.props;
 const t = useTranslations(locale);
 
-const repoUrl = "https://github.com/peltmonger/stardrive";
+const repoUrl = "https://github.com/hasanataarslan";
 const dataFilePath = "src/data/examples.json";
 const dataFileUrl = `${repoUrl}/blob/main/${dataFilePath}`;
 const discussionsUrl = `${repoUrl}/discussions/categories/show-and-tell`;
-const generatorTag = '<meta name="generator" content="Astro Stardrive" />';
+const generatorTag = '<meta name="generator" content="Astro" />';
 
 // Split a translated string on a placeholder so the middle part can be rendered
 // as markup. Returns [before, after].

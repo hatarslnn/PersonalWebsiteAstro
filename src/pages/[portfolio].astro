@@ -1,0 +1,16 @@
+---
+import Layout from '@layouts/default.astro';
+import PortfolioPage from '@components/portfolio/portfolio-page.astro';
+import { portfolioPages } from '@data/portfolio';
+
+export function getStaticPaths() {
+  return Object.keys(portfolioPages).map((portfolio) => ({ params: { portfolio } }));
+}
+
+const page = portfolioPages[Astro.params.portfolio ?? ''];
+if (!page) return Astro.rewrite('/404_dynamic');
+---
+
+<Layout title={page.title} description={page.intro} showFooterBanner={false}>
+  <PortfolioPage {page} />
+</Layout>
