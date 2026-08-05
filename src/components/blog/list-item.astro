@@ -2,7 +2,8 @@
 import { Icon } from "astro-icon/components";
 import { getLocaleUrl, useTranslations } from "@utils/i18n";
 import { Image } from 'astro:assets';
-import FallbackImage from "@images/content/articles-fallback.jpg";
+import FirstBlog from "@images/content/first-blog.jpeg";
+
 import type { CollectionEntry } from "astro:content";
 import { themeConfig } from '~/theme.config';
 import { getReadingTime } from '@utils/reading-time';
@@ -26,7 +27,7 @@ const featured = entry.data.featured || false;
 const t = useTranslations(locale);
 
 // define image with potential fallback
-const imageFile = entry.data.image?.file ? entry.data.image.file : (!entry.data.image?.url && themeConfig.articles?.imageFallback) ? FallbackImage : null;
+const imageFile = entry.data.image?.file ? entry.data.image.file : (!entry.data.image?.url && themeConfig.articles?.imageFallback) ? FirstBlog : null;
 
 ---
 

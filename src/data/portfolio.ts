@@ -1,13 +1,16 @@
-import type { ImageMetadata } from 'astro';
 import GroupShot from '@images/group-shot.png';
 import PromoVideoThumbnail from '@images/promo-video-thumbnail.jpg';
+import PromoVideoThumbnail2 from '@images/promo-video-thumbnail2.jpg';
+import PromoVideoThumbnail3 from '@images/promo-video-thumbnail3.jpeg';
 import Telescope from '@images/telescope.png';
+
+type PortfolioImage = typeof GroupShot;
 
 export interface PortfolioSection {
   title: string;
   text?: string;
   items?: string[];
-  images?: Array<{ src: ImageMetadata; alt: string }>;
+  images?: Array<{ src: PortfolioImage; alt: string }>;
 }
 
 export interface PortfolioPage {
@@ -80,9 +83,9 @@ export const portfolioPages: Record<string, PortfolioPage> = {
   music: {
     title: 'Music',
     eyebrow: 'Creative practice',
-    intro: 'Music has been an important part of my life for more than 7.5 years. I play electric guitar and continue developing my musical skills through disciplined practice, performance, and curiosity.',
+    intro: 'Music has been an important part of my life for more than 7 years. I play electric guitar and continue developing my musical skills through disciplined practice, performance, and curiosity.',
     sections: [
-      { title: 'Music in practice', text: 'My connection with the guitar began in second grade, when my mathematics teacher wrote songs about the topics we were learning and composed them on guitar. Seeing new ideas turn into melodies made the instrument feel both creative and approachable.', items: ['Electric Guitar', 'Trinity College London Grade 8', 'Rockschool Electric Guitar Grade 2'], images: [{ src: PromoVideoThumbnail, alt: 'A moment reflecting the creative side of the portfolio' }, { src: Telescope, alt: 'A calm visual detail connected to personal interests' }] },
+      { title: 'Music in practice', text: 'My connection with the guitar began in second grade, when my mathematics teacher wrote songs about the topics we were learning and composed them on guitar. Seeing new ideas turn into melodies made the instrument feel both creative and approachable.', items: ['Electric Guitar', 'Trinity College London Grade 8', 'Rockschool Electric Guitar Grade 2'], images: [{ src: PromoVideoThumbnail2, alt: 'A moment reflecting the creative side of the portfolio' }, { src: PromoVideoThumbnail3, alt: 'A calm visual detail connected to personal interests' }] },
     ],
   },
   'science-technology': {
@@ -101,7 +104,7 @@ export const portfolioPages: Record<string, PortfolioPage> = {
     title: 'Beyond the classroom',
     eyebrow: 'Personal interests',
     intro: 'Learning also happens away from a screen, a classroom, or a competition field.',
-    sections: [{ title: 'Activities', items: ['Electric Guitar — Trinity College London Grade 8 (2025)', 'Electric Guitar — Rockschool Grade 2 (2023)', 'Reading: mathematics and adventure'] }],
+    sections: [{ title: 'Activities', items: ['Electric Guitar — Trinity College London Grade 8 (2025)', 'Electric Guitar — Rockschool Grade 2 (2023)', 'Reading: mathematics, writing, and adventure'] }],
   },
   gallery: {
     title: 'Gallery',

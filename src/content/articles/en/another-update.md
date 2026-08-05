@@ -1,15 +1,23 @@
 ---
 publishDate: 2026-07-22
-title: Another update
-excerpt: A second note about projects, learning, and the things I am exploring.
-tags: [personal, projects]
+title: What FIRST Robotics Changed in Me
+excerpt: A reflection on teamwork, discipline, and the lessons that stayed with me after robotics.
+tags: [personal, projects, robotics]
 categories: [personal]
 author:
   name: Hasan Ata Arslan
 ---
 
-This is another article. Each post lives in its own Markdown file, which keeps writing separate from the design of the website.
+This article is a short reflection on what FIRST Robotics taught me beyond technical skills.
 
-## Publishing a new post
+## What changed in me
 
-Create a new file in `src/content/articles/en`, add a title, date, and short excerpt at the top, then write the article below it. The blog automatically shows newest posts first.
+Robotics helped me understand that progress is rarely individual. I learned how to listen carefully, communicate clearly, and keep moving even when the plan changed at the last minute.
+
+## Why it mattered
+
+The experience shaped the way I approach problems today. It made me more disciplined, more patient, and more curious about how engineering, teamwork, and persistence fit together in real life.
+
+## What I still carry with me
+
+I still remember the feeling of solving a difficult problem together with a team. That lesson stayed with me longer than any single project.

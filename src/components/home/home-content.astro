@@ -3,7 +3,7 @@ import { Icon } from "astro-icon/components";
 import Reveal from "@components/reveal.astro";
 import { useTranslations, getLocaleUrl } from "@utils/i18n";
 import { themeConfig } from "~/theme.config";
-import interstitialVideo from "@images/interstitial.mp4";
+import interstitialVideo2 from "@images/interstitial2.mp4";
 
 interface Props {
   locale?: string;
@@ -96,7 +96,7 @@ const featuresUrl = "/research";
   <!-- ── Parallax Video ── -->
   <div class="parallax-video hidden md:block" data-parallax-video>
     <div class="parallax-video__pin">
-      <video class="parallax-video__media" data-parallax-video-el data-src={interstitialVideo} muted playsinline preload="none" aria-hidden="true"></video>
+      <video class="parallax-video__media" data-parallax-video-el data-src={interstitialVideo2} muted playsinline preload="none" aria-hidden="true"></video>
       <div class="parallax-video__overlay">
         <Reveal class="flex flex-col items-center gap-3 px-6 text-center">
           <span class="text-sm font-semibold tracking-[0.2em] text-white/80 uppercase">

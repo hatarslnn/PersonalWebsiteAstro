@@ -1,19 +1,19 @@
 ---
 publishDate: 2026-07-22
-title: My first article
-excerpt: A starting point for sharing ideas, projects, and lessons learned.
+title: Building My Digital Home
+excerpt: A simple space to share projects, ideas, and small lessons learned along the way.
 tags: [personal, learning]
 categories: [personal]
 author:
   name: Hasan Ata Arslan
 ---
 
-This is the first post in my blog. I will use this space to document the work I do, the questions I explore, and the lessons I learn along the way.
+This is the first post in my blog. I use this space to document the work I do, the questions I explore, and the lessons I learn as I build.
 
 ## What I want to share
 
-Some posts will be short progress notes; others may be deeper write-ups of a project, a competition, or a topic I am studying. The goal is to make the process as useful as the final result.
+Some posts will be short updates, while others will dive deeper into a project, a competition, or a topic I am studying. The goal is to make the process useful, not just the final result.
 
 ## A work in progress
 
-This page is designed for calm, focused reading. I can update this Markdown file whenever I have something new to publish.
+This page is meant to be a calm place for reflection and progress. I can update this Markdown file whenever I have something new to publish.
